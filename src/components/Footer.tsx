@@ -10,7 +10,7 @@ export function Footer() {
           <p className="font-display font-semibold text-[var(--color-text)]">
             PRASAD<span className="text-[var(--color-cyan)]">.</span>MK
           </p>
-          <p className="text-xs text-[var(--color-dim)] mt-1">Java Backend Developer | DevOps &amp; CI/CD</p>
+          <p className="text-xs text-[var(--color-dim)] mt-1">Java Full Stack Developer | Spring Boot | React.js</p>
         </div>
 
         <div className="flex items-center gap-5">

@@ -51,7 +51,7 @@ export function Contact() {
             Let's Build Something Reliable.
           </h2>
           <p className="text-[var(--color-muted)] max-w-lg mb-14">
-            I'm open to entry-level Java Backend and Java Developer opportunities with DevOps exposure.
+            I'm open to entry-level Java Full Stack, Java Developer and Spring Boot opportunities.
           </p>
         </motion.div>
 

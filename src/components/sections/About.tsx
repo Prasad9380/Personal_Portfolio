@@ -3,10 +3,10 @@ import { Eyebrow } from "../ui/Eyebrow";
 import { education } from "../../data/resume";
 
 const snapshot = [
-  { label: "ROLE", value: "Java Backend Developer" },
-  { label: "FOCUS", value: "Backend Development" },
-  { label: "STACK", value: "Java + MySQL + Docker" },
-  { label: "INTEREST", value: "Backend Systems & DevOps" },
+  { label: "ROLE", value: "Java Full Stack Developer" },
+  { label: "FOCUS", value: "Full Stack Web Applications" },
+  { label: "STACK", value: "Spring Boot + React + MySQL" },
+  { label: "INTEREST", value: "Secure APIs & DevOps" },
 ];
 
 export function About() {
@@ -24,17 +24,17 @@ export function About() {
             About Me
           </h2>
           <p className="mt-6 text-[var(--color-muted)] leading-relaxed max-w-lg">
-            I am a Computer Science &amp; Engineering graduate and Java Backend Developer focused
-            on building reliable, maintainable and database-driven applications.
+            I am a Computer Science &amp; Engineering graduate and Java Full Stack Developer focused
+            on building secure, maintainable web applications from REST API to user interface.
           </p>
           <p className="mt-4 text-[var(--color-muted)] leading-relaxed max-w-lg">
-            Graduating {education.period} with a CGPA of {education.cgpa} from {education.institution}, I work
-            across Java, OOP, JDBC and MySQL, with hands-on DevOps exposure through Docker, Linux,
-            Git, CI/CD and AWS fundamentals.
+            A {education.period} graduate with a CGPA of {education.cgpa} from {education.institution}, I work
+            across Java, Spring Boot, Spring Security, JPA/Hibernate, React.js and MySQL, with DevOps
+            exposure through Docker, Linux, GitHub Actions, GitLab CI and AWS fundamentals.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-2">
-            {["Java", "OOP", "JDBC", "MySQL", "Docker", "Linux", "Git", "CI/CD", "AWS Fundamentals"].map((tag) => (
+            {["Java", "Spring Boot", "Spring Security", "JPA", "React.js", "MySQL", "JWT", "Docker", "CI/CD"].map((tag) => (
               <span
                 key={tag}
                 className="rounded-full border border-[var(--color-line)] px-3 py-1.5 font-mono text-xs text-[var(--color-muted)]"

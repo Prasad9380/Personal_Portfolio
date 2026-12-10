@@ -28,21 +28,21 @@ export function Hero() {
             variants={item}
             className="inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 font-mono text-xs text-[var(--color-cyan)] mb-6"
           >
-            JAVA BACKEND DEVELOPER
+            JAVA FULL STACK DEVELOPER
           </motion.div>
 
           <motion.h1
             variants={item}
             className="font-display text-4xl sm:text-5xl lg:text-[3.4rem] font-semibold leading-[1.08] tracking-tight text-[var(--color-text)]"
           >
-            Building reliable backend systems
+            Building full-stack web apps
             <br />
-            with <span className="text-gradient">Java &amp; DevOps</span>.
+            with <span className="text-gradient">Spring Boot &amp; React</span>.
           </motion.h1>
 
           <motion.p variants={item} className="mt-6 text-[var(--color-muted)] text-base md:text-lg leading-relaxed max-w-lg">
-            I build maintainable Java applications, database-driven systems and deployment
-            workflows using Java, JDBC, MySQL, Docker, CI/CD and AWS fundamentals.
+            I build secure REST APIs, responsive React interfaces and relational databases
+            using Java, Spring Boot, Spring Security, JPA, MySQL and Docker.
           </motion.p>
 
           <motion.div variants={item} className="mt-9 flex flex-wrap items-center gap-3">

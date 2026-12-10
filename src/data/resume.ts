@@ -5,7 +5,7 @@ export const profile = {
   name: "Prasad Manjunath Kandagal",
   shortName: "Prasad M. Kandagal",
   initials: "PMK",
-  role: "Java Backend Developer | DevOps & CI/CD",
+  role: "Java Full Stack Developer | Spring Boot | React.js | DevOps",
   location: "Bangalore, India",
   phone: "+91 9380757218",
   email: "prasadmk2004@gmail.com",
@@ -14,29 +14,29 @@ export const profile = {
   github: "github.com/Prasad9380",
   githubUrl: "https://github.com/Prasad9380",
   summary:
-    "Java Backend Developer (B.E. CSE, 2026, CGPA 7.9) with hands-on internship experience building CRUD-based applications using Core Java, OOP, JDBC, and MySQL. Comfortable working across the deployment pipeline with Docker, Linux shell scripting, and CI/CD workflows in GitHub Actions and GitLab CI, alongside AWS Cloud Fundamentals knowledge of EC2, S3, and IAM. Seeking an entry-level Java Developer or Java Backend role with DevOps exposure to build and ship reliable, scalable backend systems in an agile team.",
-  resumeFile: `${import.meta.env.BASE_URL}resume/Prasad_Kandagal_Java_Backend_DevOps.pdf`,
+    "Entry-level Java Full Stack Developer with internship experience building web applications using Java, Spring Boot, React.js, and MySQL. Strong foundation in Object-Oriented Programming (OOP), RESTful APIs, MVC architecture, Spring Security, Spring Data JPA, and Hibernate. Skilled in developing backend services, integrating frontend applications, implementing JWT authentication, and designing relational databases. Familiar with Docker, Linux, GitHub Actions, GitLab CI, AWS fundamentals, and Agile methodologies.",
+  resumeFile: `${import.meta.env.BASE_URL}resume/Prasad_Kandagal_Java_Full_Stack_Fresher.pdf`,
 };
 
 export const heroPipeline = [
-  { id: "java", label: "Java", x: 50, y: 12 },
-  { id: "jdbc", label: "JDBC", x: 14, y: 34 },
-  { id: "mysql", label: "MySQL", x: 84, y: 34 },
-  { id: "docker", label: "Docker", x: 10, y: 68 },
-  { id: "git", label: "Git", x: 50, y: 82 },
-  { id: "cicd", label: "CI/CD", x: 90, y: 68 },
-  { id: "aws", label: "AWS", x: 50, y: 50 },
+  { id: "react", label: "React", x: 50, y: 12 },
+  { id: "spring", label: "Spring Boot", x: 14, y: 34 },
+  { id: "security", label: "Security", x: 84, y: 34 },
+  { id: "jpa", label: "JPA", x: 10, y: 68 },
+  { id: "mysql", label: "MySQL", x: 50, y: 82 },
+  { id: "docker", label: "Docker", x: 90, y: 68 },
+  { id: "java", label: "Java", x: 50, y: 50 },
 ] as const;
 
 export const heroConnections: [string, string][] = [
-  ["java", "jdbc"],
+  ["react", "spring"],
+  ["react", "security"],
+  ["react", "java"],
+  ["spring", "jpa"],
+  ["security", "docker"],
+  ["jpa", "mysql"],
+  ["docker", "mysql"],
   ["java", "mysql"],
-  ["java", "aws"],
-  ["jdbc", "docker"],
-  ["mysql", "cicd"],
-  ["docker", "git"],
-  ["cicd", "git"],
-  ["aws", "git"],
 ];
 
 export type SkillCategory = {
@@ -46,57 +46,73 @@ export type SkillCategory = {
 };
 
 export const skillCategories: SkillCategory[] = [
-  { id: "languages", label: "Languages", skills: ["Java (Core & Advanced)", "Python (Basic)", "SQL"] },
+  {
+    id: "languages",
+    label: "Languages",
+    skills: ["Java", "JavaScript (ES6)", "SQL", "Python (Basic)"],
+  },
   {
     id: "backend",
     label: "Backend",
     skills: [
-      "OOP",
-      "Collections Framework",
-      "Exception Handling",
-      "Multithreading",
-      "JVM",
+      "Spring Boot 3",
+      "Spring MVC",
+      "Spring Security",
+      "Spring Data JPA",
+      "Hibernate",
       "JDBC",
-      "DAO Pattern",
+      "RESTful APIs",
+      "Lombok",
     ],
+  },
+  {
+    id: "frontend",
+    label: "Frontend",
+    skills: ["React.js", "React Hooks", "React Router", "HTML5", "CSS3", "Bootstrap", "Axios"],
   },
   {
     id: "database",
     label: "Database",
-    skills: ["MySQL", "Database Design", "Normalization", "Parameterized Queries"],
+    skills: ["MySQL", "Database Design", "Normalization"],
   },
   {
     id: "devops",
-    label: "DevOps & CI/CD",
-    skills: ["Docker", "GitHub Actions", "GitLab CI", "Linux / Shell Scripting", "Git", "GitHub"],
+    label: "DevOps & Cloud",
+    skills: ["Docker", "Linux", "GitHub Actions", "GitLab CI", "AWS Fundamentals"],
   },
   {
-    id: "cloud",
-    label: "Cloud",
-    skills: ["AWS EC2", "AWS S3", "AWS IAM", "Cloud Architecture Basics"],
+    id: "tools",
+    label: "Developer Tools",
+    skills: ["Git", "GitHub", "Postman", "IntelliJ IDEA", "Eclipse", "VS Code"],
   },
-  { id: "web", label: "Web", skills: ["HTML5", "CSS3", "JavaScript (Basic)"] },
-  { id: "tools", label: "Tools", skills: ["Eclipse", "IntelliJ IDEA", "VS Code"] },
   {
-    id: "methodologies",
-    label: "Methodologies",
-    skills: ["SDLC", "Agile / Scrum", "Requirement Analysis", "Incremental Development"],
+    id: "core",
+    label: "Core Concepts",
+    skills: [
+      "OOP",
+      "Collections",
+      "Exception Handling",
+      "Multithreading",
+      "JVM",
+      "Data Structures & Algorithms",
+      "Agile Scrum",
+    ],
   },
 ];
 
 export const experience = [
   {
-    role: "Full Stack Java Developer Intern",
-    company: "Pankaj Sir Academy",
-    period: "January 2026 – Present",
+    role: "Java Full Stack Developer Intern",
+    company: "Pentagon Space Pvt Ltd",
+    period: "July 2026 – Present",
     location: "Bangalore",
     highlights: [
-      "Developed and deployed 3+ Java applications with full CRUD functionality using JDBC and MySQL, reducing data retrieval time through optimized SQL queries.",
-      "Engineered modular, maintainable Java modules applying OOP principles (inheritance, polymorphism, encapsulation), enabling 40% faster code reuse across projects.",
-      "Implemented robust exception handling and input validations, reducing runtime errors by an estimated 60% in practice tasks.",
-      "Used Docker and Linux shell scripting to containerize and run practice applications consistently across environments.",
-      "Collaborated with peers using Git for version control, managing branches, commits, and pull requests in a simulated agile sprint environment; explored GitHub Actions/GitLab CI for automated build and test workflows.",
-      "Followed Agile Scrum methodology: participated in stand-ups, sprint planning, and iterative delivery of feature modules.",
+      "Develop and enhance full-stack application features using Java, Spring Boot, React.js, and MySQL in a collaborative environment.",
+      "Engineer RESTful APIs and implement backend business logic following Controller-Service-Repository architecture.",
+      "Design and manage database operations using MySQL, Spring Data JPA, Hibernate, and SQL queries.",
+      "Create reusable React components and responsive user interfaces using React Hooks, HTML5, CSS3, and Bootstrap.",
+      "Strengthen application reliability through exception handling, input validation, debugging, and API testing.",
+      "Collaborate using Git and GitHub while leveraging Docker, Linux, and CI/CD workflows with GitHub Actions and GitLab CI.",
     ],
   },
 ];
@@ -109,72 +125,78 @@ export type Project = {
   description: string;
   features: string[];
   repoUrl?: string;
-  visual: "db" | "terminal";
+  visual: "healthcare" | "shop";
 };
 
 export const projects: Project[] = [
   {
-    id: "expense-tracker",
-    name: "Personal Expense Tracker",
+    id: "healthcare-management",
+    name: "Healthcare Management System",
     tag: "01",
-    tech: ["Java", "MySQL", "JDBC", "Docker"],
+    tech: ["Java", "Spring Boot 3", "Spring Security", "MySQL", "Hibernate"],
     description:
-      "Desktop Java application for recording, categorizing and viewing income and daily expenses with persistent MySQL storage.",
+      "Role-based healthcare platform with separate Admin, Doctor, and Patient portals for managing appointments end to end.",
     features: [
-      "Normalized 3-table database schema — users, categories, transactions",
-      "Parameterized SQL queries via JDBC to prevent SQL injection",
-      "DAO pattern separating business logic from data access",
-      "OOP architecture built for maintainability and testability",
-      "Containerized with Docker for consistent local setup and portability",
+      "Admin, Doctor, and Patient portals with role-based access control using Spring Security and SecurityFilterChain",
+      "Appointment scheduling module with availability validation and duplicate booking prevention",
+      "Appointment lifecycle management (REQUESTED, ACCEPTED, REJECTED) with automated email notifications via JavaMailSender",
+      "Structured relational database entities and custom Spring Data JPA queries",
+      "Dashboards for appointment tracking and management",
     ],
-    visual: "db",
+    visual: "healthcare",
   },
   {
-    id: "student-management",
-    name: "Student Management System",
+    id: "shopease",
+    name: "ShopEase: Full-Stack E-Commerce Platform",
     tag: "02",
-    tech: ["Java", "MySQL"],
-    description: "Console-based system for managing student academic records.",
+    tech: ["Java 17", "Spring Boot 3", "Spring Security", "MySQL", "React 18"],
+    description:
+      "Full-stack e-commerce platform built with Spring Boot REST APIs, JPA, Flyway, MySQL, and React, featuring product catalog, cart, wishlist, coupons, checkout, and order tracking.",
     features: [
-      "Add, update, delete and search students by roll number or name",
-      "Custom exception classes for duplicate entries and record-not-found cases",
-      "Foreign key relationships enforcing referential integrity",
-      "Improved error traceability through structured exception handling",
+      "JWT authentication, role-based access control, email verification, and password reset",
+      "Secure payment processing with Razorpay, including webhooks and signature verification",
+      "Transaction-safe order management with inventory locking to prevent overselling",
+      "Deployed using Docker Compose and Nginx",
+      "Automated testing using JUnit, Vitest, and Playwright",
     ],
-    visual: "terminal",
+    visual: "shop",
   },
 ];
 
 export const certifications = [
   {
-    name: "Java Programming Certification",
-    topics: "Core Java, OOP, Collections, Exception Handling",
+    name: "Java Full Stack Development",
+    topics: "Pentagon Space Pvt Ltd",
   },
   {
-    name: "SQL & Database Fundamentals",
-    topics: "Relational databases, Normalization, Query Optimization",
+    name: "Java Fundamentals",
+    topics: "Scalar Topics",
   },
   {
-    name: "AWS Cloud Fundamentals",
-    topics: "EC2, S3, IAM, Cloud architecture basics",
+    name: "AWS Cloud Practitioner Essentials",
+    topics: "AWS Skill Builder",
+  },
+  {
+    name: "SQL and Database Fundamentals",
+    topics: "Relational databases and SQL",
   },
 ];
 
 export const education = {
   degree: "Bachelor of Engineering — Computer Science & Engineering",
-  institution: "BGS Institute of Technology, Bangalore",
-  period: "June 2026",
+  institution: "Adichunchanagiri University, BG Nagar",
+  period: "2022 – 2026",
   cgpa: "7.9 / 10",
   coursework: ["Data Structures", "Algorithms", "DBMS", "Operating Systems", "Software Engineering"],
 };
 
 export const pipelineStages = [
-  { id: "code", label: "Java Code", detail: "Writing modular, OOP-driven Java with JDBC data access." },
+  { id: "code", label: "Code", detail: "Spring Boot REST APIs and React frontends, written with OOP principles." },
   { id: "git", label: "Git", detail: "Version control — branches, commits, and pull requests." },
   { id: "github", label: "GitHub", detail: "Central repository for review and collaboration." },
   { id: "cicd", label: "CI/CD", detail: "Automated build and test workflows in GitHub Actions & GitLab CI." },
   { id: "docker", label: "Docker", detail: "Containerizing the app for consistent environments." },
-  { id: "aws", label: "AWS", detail: "Cloud fundamentals — EC2, S3, IAM." },
+  { id: "aws", label: "AWS", detail: "Cloud fundamentals through AWS Cloud Practitioner Essentials." },
 ];
 
 export const navLinks = [
